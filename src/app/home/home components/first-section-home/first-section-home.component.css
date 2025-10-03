@@ -1,0 +1,351 @@
+/* General reset */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* font-family: 'Tajawal', sans-serif; */
+  /* استخدام خط عربي حديث وجذاب */
+  line-height: 1.6;
+  direction: rtl;
+  /* تعيين اتجاه النص من اليمين لليسار للصفحة بأكملها */
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+.first-section {
+  width: 100vw;
+  min-height: 100vh;
+  /* يسمح للمحتوى بالتمدد */
+  background-image: url("../../../../../public/background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* لتركيز المحتوى في المنتصف */
+  position: relative;
+  padding: 20px;
+  /* تباعد داخلي للحواف */
+  overflow: hidden;
+  /* لمنع أي تجاوز غير مرغوب فيه */
+}
+
+.top-buttons-container {
+  /* هذا هو الكونتينر الجديد للأزرار العلوية */
+  display: flex;
+  /* لجعل الأزرار جنبًا إلى جنب */
+  gap: 25px;
+  /* مسافة بين الأزرار */
+  margin-top: 30px;
+  /* تباعد من الأعلى */
+  margin-bottom: 50px;
+  /* تباعد جيد أسفل الزر */
+  z-index: 10;
+  /* ضمان ظهور الأزرار فوق أي عناصر أخرى */
+  flex-wrap: wrap;
+  /* تسمح للأزرار بالنزول لسطر جديد على الشاشات الصغيرة */
+  justify-content: center;
+  /* توسيط الأزرار */
+}
+
+/* الأزرار الرئيسية والثانوية */
+.main-cta-button,
+.secondary-cta-button {
+  /* تطبيق تنسيق عام للأزرار */
+  padding: 18px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: capitalize;
+  outline: none;
+  text-decoration: none;
+  /* مهم للرابط ليزيل الخط السفلي */
+  display: inline-flex;
+  /* لضمان محاذاة النص والآيكونات إن وجدت */
+  align-items: center;
+  /* توسيط المحتوى داخل الزر */
+  justify-content: center;
+  /* توسيط المحتوى داخل الزر */
+}
+
+.main-cta-button {
+  color: white;
+  background-color: #156313;
+  /* اللون الأخضر الأساسي */
+  box-shadow: 0 8px 20px rgba(21, 99, 19, 0.4);
+  /* ظل خاص للزر الأساسي */
+}
+
+.main-cta-button:hover {
+  background-color: #3b9339;
+  /* لون أخضر أفتح عند التحويم */
+  transform: translateY(-5px);
+  /* رفع الزر لأعلى */
+  box-shadow: 0 12px 25px rgba(21, 99, 19, 0.6);
+  /* ظل أقوى عند التحويم */
+}
+
+.secondary-cta-button {
+  color: #156313;
+  /* لون نص أخضر */
+  background-color: white;
+  /* خلفية بيضاء */
+  border: 2px solid #156313;
+  /* حدود خضراء */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  /* ظل أخف */
+}
+
+.secondary-cta-button:hover {
+  background-color: #f0fdf0;
+  /* خلفية خضراء فاتحة جداً عند التحويم */
+  color: #115010;
+  /* لون نص أغمق قليلاً */
+  border-color: #115010;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+#home {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  /* يسمح لهوم بأخذ المساحة المتاحة */
+}
+
+.hero-content-wrapper {
+  display: flex;
+  flex-direction: row;
+  /* الصورة والنص جنبًا إلى جنب افتراضيًا */
+  align-items: center;
+  justify-content: space-between;
+  /* توزيع المساحة بين الصورة والنص */
+  gap: 80px;
+  /* مسافة كبيرة بين العنصرين */
+  max-width: 1300px;
+  /* تحديد أقصى عرض للكونتينر */
+  width: 90%;
+  /* عرض مرن */
+  padding: 50px;
+  /* تباعد داخلي كبير للكونتينر */
+  background-color: #f0fdf0;
+  background: linear-gradient(135deg, rgba(240, 253, 240, 0.8), rgba(255, 255, 255, 0.8));
+  /* شبه معتم لإبراز المحتوى */
+  border-radius: 20px;
+  /* زوايا دائرية أكثر حداثة */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  /* ظل عميق وجميل */
+  text-align: right;
+  /* محاذاة النص لليمين للغة العربية */
+  z-index: 2;
+  position: relative;
+}
+
+.hero-text {
+  flex: 1;
+  /* يسمح للنص بأخذ المساحة المتاحة */
+  min-width: 350px;
+  /* أدنى عرض للنص */
+}
+
+.hero h1 {
+  font-size: 3rem;
+  /* عنوان أكبر وأكثر جاذبية */
+  margin-bottom: 10px;
+  font-weight: 900;
+  /* خط سميك جداً */
+  color: #d3b84c;
+  /* لون داكن وغني */
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+  /* ظل خفيف للنص لإبرازه */
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  /* عنوان فرعي أكبر */
+  margin-bottom: 30px;
+  color: #156313;
+  /* لون أخضر مميز */
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  /* حجم نص أكبر لسهولة القراءة */
+  margin-bottom: 45px;
+  color: #555;
+  line-height: 1.8;
+  text-align: justify;
+  /* محاذاة النص لتعبئة الأسطر بشكل متساوٍ */
+}
+
+.hero-image {
+  flex-shrink: 0;
+  /* منع الصورة من الانكماش */
+  max-width: 550px;
+  /* أقصى عرض للصورة */
+  width: 100%;
+  /* عرض مرن */
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  /* زوايا دائرية للصورة */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  /* ظل عميق للصورة */
+  object-fit: cover;
+  /* لضمان تغطية الصورة للمساحة بشكل جيد */
+  display: block;
+  /* إزالة أي مسافات إضافية تحت الصورة */
+}
+
+/* الاستجابة للشاشات الصغيرة */
+@media (max-width: 1024px) {
+
+  /* نقطة توقف للأجهزة اللوحية والشاشات الصغيرة */
+  .hero-content-wrapper {
+    flex-direction: column;
+    /* الصورة والنص يتراصان عموديا */
+    gap: 50px;
+    padding: 40px;
+    width: 95%;
+    text-align: center;
+    /* توسيط النص على الشاشات الصغيرة */
+  }
+
+  .hero-text {
+    min-width: unset;
+    /* إزالة الحد الأدنى للعرض */
+    order: 2;
+    /* وضع النص أسفل الصورة */
+  }
+
+  .hero-image {
+    order: 1;
+    /* وضع الصورة أعلى النص */
+    max-width: 450px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    text-align: center;
+    /* توسيط الباراجراف أيضاً */
+  }
+
+  .main-cta-button,
+  .secondary-cta-button {
+    padding: 15px 30px;
+    font-size: 1.15rem;
+  }
+
+  .top-buttons-container {
+    flex-direction: column;
+    /* الأزرار تتراص عمودياً على الشاشات الصغيرة */
+    gap: 15px;
+    /* مسافة أقل بين الأزرار */
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* نقطة توقف للهواتف الذكية الأكبر */
+  .first-section {
+    padding: 15px;
+  }
+
+  .hero-content-wrapper {
+    padding: 30px;
+    gap: 40px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+  }
+
+  .hero-image {
+    max-width: 380px;
+  }
+
+  .main-cta-button,
+  .secondary-cta-button {
+    width: 90%;
+    /* الأزرار تأخذ عرضاً أكبر لسهولة الضغط */
+    max-width: 350px;
+    /* حد أقصى لعرض الزر */
+  }
+}
+
+@media (max-width: 576px) {
+
+  /* نقطة توقف للهواتف الذكية الصغيرة */
+  .top-buttons-container {
+    margin-bottom: 30px;
+  }
+
+  .main-cta-button,
+  .secondary-cta-button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+
+  .hero-content-wrapper {
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .hero h2 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .hero-image {
+    max-width: 280px;
+  }
+}

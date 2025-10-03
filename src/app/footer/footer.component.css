@@ -1,0 +1,223 @@
+.main-footer {
+  background-color: #156313;
+  /* نفس لون الـ topnav */
+  color: white;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  /* لضمان الاتجاه من اليمين لليسار */
+  padding: 50px 0 20px 0;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 50px;
+  /* لترك مسافة بين المحتوى والفوتر */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  /* للسماح للعناصر بالنزول لأسفل في الشاشات الصغيرة */
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.footer-section {
+  flex: 1;
+  padding: 20px;
+  min-width: 250px;
+  /* لتجنب تداخل العناصر في الشاشات الصغيرة جدًا */
+  margin-bottom: 20px;
+}
+
+.footer-section.about .icon {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.footer-section.about .icon img {
+  height: 50px;
+  /* حجم الشعار في الفوتر */
+  border-radius: 50%;
+  margin-left: 10px;
+  /* مسافة عن النص لليمين */
+}
+
+.footer-section.about .icon h1 {
+  font-size: 30px;
+  color: white;
+  /* لجعل النص أبيض في الفوتر */
+  font-weight: 600;
+  font-style: italic;
+  margin: 0;
+}
+
+.footer-section.about p {
+  margin-bottom: 20px;
+}
+
+.footer-section .contact-info span {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.footer-section .contact-info i {
+  margin-left: 10px;
+  /* مسافة الأيقونة عن النص */
+  color: #DBDFD0;
+}
+
+.footer-section .socials a {
+  border: 1px solid #DBDFD0;
+  width: 40px;
+  height: 40px;
+  padding-top: 7px;
+  margin-left: 5px;
+  text-align: center;
+  display: inline-block;
+  font-size: 1.3em;
+  border-radius: 50%;
+  transition: all 0.3s;
+  color: white;
+}
+
+.footer-section .socials a:hover {
+  background-color: #3b9339;
+  /* نفس تأثير الـ hover للزر الأخضر */
+  border-color: #3b9339;
+}
+
+.footer-section h2 {
+  color: #DBDFD0;
+  /* لون مميز للعناوين الفرعية */
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.footer-section.links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section.links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section.links ul li a {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.footer-section.links ul li a:hover {
+  color: #DBDFD0;
+  padding-right: 5px;
+  /* تأثير بسيط عند المرور */
+}
+
+.footer-section.contact-form .text-input {
+  background-color: #2e7a2c;
+  /* لون أغمق قليلاً لخلفية الإدخال */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  width: calc(100% - 30px);
+  /* عرض مناسب مع البادينغ */
+  border-radius: 5px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 15px;
+  text-align: right;
+  /* محاذاة النص لليمين */
+}
+
+.footer-section.contact-form .text-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-section.contact-form textarea {
+  height: 100px;
+  resize: vertical;
+  /* للسماح بتغيير ارتفاع textarea */
+}
+
+.footer-section.contact-form .footer-btn {
+  background-color: #3b9339;
+  /* لون زر الإرسال */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+}
+
+.footer-section.contact-form .footer-btn i {
+  margin-left: 10px;
+  /* مسافة الأيقونة عن النص */
+}
+
+.footer-section.contact-form .footer-btn:hover {
+  background-color: #156313;
+  /* لون أغمق عند التمرير */
+}
+
+.footer-bottom {
+  background-color: #114c10;
+  /* لون أغمق قليلاً للجزء السفلي من الفوتر */
+  color: rgba(255, 255, 255, 0.7);
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  bottom: 0px;
+  left: 0px;
+  padding-top: 20px;
+  margin-top: 30px;
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section {
+    margin-bottom: 30px;
+  }
+
+  .footer-section.about .icon {
+    justify-content: center;
+  }
+
+  .footer-section .socials {
+    text-align: center;
+  }
+
+  .footer-section.contact-form .text-input {
+    width: calc(100% - 40px);
+  }
+}
+
+/* For even smaller screens */
+@media (max-width: 480px) {
+  .main-footer {
+    padding: 30px 0 15px 0;
+    font-size: 14px;
+  }
+
+  .footer-section h2 {
+    font-size: 18px;
+  }
+
+  .footer-section.about .icon h1 {
+    font-size: 25px;
+  }
+
+  .footer-section.about .icon img {
+    height: 40px;
+  }
+}

@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: 'Roboto', sans-serif;
+  /* background-image:url("./../../../public/image.png");
+  background-repeat: no-repeat;
+  background-size: cover; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+}
+
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: #C4D7FF; /* Light Yellow */
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #507687; /* Medium Blue */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-field {
+  padding: 12px 20px;
+  font-size: 16px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  transition: all 0.3s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #507687; /* Medium Blue */
+  box-shadow: 0 0 8px rgba(80, 118, 135, 0.3);
+  background-color: #fff;
+}
+
+.btn-submit {
+  background-color: #B8001F; /* Orange */
+  color: #FCFAEE; /* Light Yellow Text */
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #800015; /* Darker Orange on hover */
+}
+
+.btn-register {
+  background-color: #507687; /* Medium Blue */
+  color: #FCFAEE; /* Light Yellow Text */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-register:hover {
+  background-color: #384B70; /* Dark Blue on hover */
+}
+
+.alert {
+  color: #B8001F; /* Orange for error message */
+  background-color: #FFC9C9;
+  border-radius: 5px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+p {
+  color: #666;
+  margin-top: 15px;
+}

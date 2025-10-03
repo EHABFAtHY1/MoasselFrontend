@@ -1,0 +1,33 @@
+<app-nav></app-nav>
+
+<div class="section-1">
+  <h1>Patients</h1>
+
+  <div class="buttons">
+    <button (click)="filterCategory('All')" [ngClass]="{'red-button': catigory === 'All'}">All</button>
+    <button (click)="filterCategory('dyed-lifted-polyps')" [ngClass]="{'red-button': catigory === 'dyed-lifted-polyps'}">dyed-lifted-polyps</button>
+    <button (click)="filterCategory('dyed-resection-margins')" [ngClass]="{'red-button': catigory === 'dyed-resection-margins'}">dyed-resection-margins</button>
+    <button (click)="filterCategory('esophagitis')" [ngClass]="{'red-button': catigory === 'esophagitis'}">esophagitis</button>
+    <button (click)="filterCategory('normal-cecum')" [ngClass]="{'red-button': catigory === 'normal-cecum'}">normal-cecum</button>
+    <br>
+    <button (click)="filterCategory('normal-pylorus')" [ngClass]="{'red-button': catigory === 'normal-pylorus'}">normal-pylorus</button>
+    <button (click)="filterCategory('normal-z-line')" [ngClass]="{'red-button': catigory === 'normal-z-line'}">normal-z-line</button>
+    <button (click)="filterCategory('polyps')" [ngClass]="{'red-button': catigory === 'polyps'}">polyps</button>
+    <button (click)="filterCategory('polyps')" [ngClass]="{'red-button': catigory === 'polyps'}">polyps</button>
+
+  </div>
+
+  <div class="menu">
+    @for (item of filteredItems; track $index) {
+
+      <div class="container">
+        <img [src]= "'http://localhost:3220/' + item.imgUrl" alt="">
+        <h2>{{item.title}} </h2>
+        <p>{{item.desc}}</p>
+      </div>
+    }
+  </div>
+</div>
+
+
+<app-footer></app-footer>

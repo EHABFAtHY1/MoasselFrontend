@@ -1,0 +1,235 @@
+.contact {
+  width: 100vw;
+  background: linear-gradient(to bottom, #F9F9F7 50%, white 50%);
+  /* نفس تدرج الخلفية */
+  padding-top: 150px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: #F9F9F7;
+  position: relative;
+  direction: rtl;
+  /* ضبط الاتجاه من اليمين لليسار */
+  text-align: right;
+  /* محاذاة النص لليمين بشكل افتراضي */
+}
+
+.contact h1 {
+  font-family: 'Cairo', sans-serif;
+  /* استخدام خط Cairo ليتناسب مع "مؤصل" */
+  font-size: 60px;
+  /* تم تعديل الحجم ليكون أقل حدة وأكثر تناسقاً */
+  font-weight: 700;
+  /* جعل الخط أثقل */
+  color: #156313;
+  /* اللون الأخضر الأساسي للموقع */
+  margin-bottom: 20px;
+  text-align: center;
+  /* العنوان يمكن أن يكون في المنتصف */
+}
+
+.contact p {
+  font-family: "DM Sans", sans-serif;
+  text-align: center;
+  /* الوصف العام يمكن أن يكون في المنتصف */
+  color: #495460;
+  padding-bottom: 70px;
+  max-width: 700px;
+  /* لضبط عرض النص */
+  margin: 0 auto 70px auto;
+}
+
+
+.form-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  /* ظل أخف */
+  width: 100%;
+  max-width: 650px;
+  /* زيادة عرض النموذج قليلاً */
+  box-sizing: border-box;
+  /* لضمان أن العرض يشمل البادينغ */
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 15px;
+  color: #333;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  text-align: right;
+  /* محاذاة الليبل لليمين */
+}
+
+input,
+textarea {
+  width: 100%;
+  /* جعل الحقول تأخذ العرض الكامل */
+  padding: 12px 15px;
+  /* زيادة البادينغ قليلاً */
+  border-radius: 25px;
+  /* شكل بيضاوي أكثر */
+  border: 1px solid #ccc;
+  font-size: 16px;
+  color: #333;
+  font-family: "DM Sans", sans-serif;
+  box-sizing: border-box;
+  /* لضمان أن العرض يشمل البادينغ والحدود */
+  text-align: right;
+  /* محاذاة النص داخل الإدخال لليمين */
+}
+
+textarea {
+  height: 150px;
+  border-radius: 15px;
+  /* يمكن أن يكون أقل استدارة قليلاً */
+  resize: vertical;
+  /* السماح بتغيير حجم الارتفاع فقط */
+}
+
+input:focus,
+textarea:focus {
+  border-color: #156313;
+  /* لون التركيز الأخضر */
+  outline: none;
+  box-shadow: 0 0 5px rgba(21, 99, 19, 0.3);
+  /* ظل خفيف عند التركيز */
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #156313;
+  /* اللون الأخضر الأساسي للموقع */
+  color: white;
+  font-size: 18px;
+  /* حجم خط أكبر للزر */
+  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  /* شكل بيضاوي أكثر للزر */
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+  font-family: 'Cairo', sans-serif;
+  /* استخدام خط Cairo للزر */
+}
+
+.submit-btn:hover {
+  background-color: #3b9339;
+  /* لون أخضر أغمق عند التمرير */
+}
+
+.alert {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  text-align: right;
+  font-family: "DM Sans", sans-serif;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border-color: #c3e6cb;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}
+
+
+.info {
+  margin: 100px 0px 50px 0px;
+  /* زيادة المسافة العلوية وتقليل السفلية */
+  display: flex;
+  align-items: flex-start;
+  /* محاذاة العناصر للأعلى */
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: right;
+  /* محاذاة النص لليمين */
+  gap: 60px;
+  /* زيادة المسافة بين العناصر */
+}
+
+.info-container {
+  min-width: 250px;
+  /* لضمان عرض كافٍ لكل حاوية معلومات */
+}
+
+.info-container>p,
+.info-container>h4 {
+  font-family: "DM Sans", sans-serif;
+  text-align: right;
+  /* محاذاة النص لليمين */
+  color: #495460;
+  margin: 0;
+}
+
+.info-container>h4 {
+  padding-bottom: 10px;
+  /* تقليل المسافة أسفل العنوان */
+  font-size: 20px;
+  /* حجم أكبر للعناوين */
+  color: #156313;
+  /* لون أخضر للعناوين */
+  font-weight: 700;
+}
+
+.green-text {
+  /* تم تغيير الكلاس من red-text إلى green-text */
+  color: #3b9339;
+  /* لون أخضر فاتح للمعلومات الهامة */
+  font-weight: 750;
+  font-size: 19px;
+}
+
+/* استجابة التصميم للشاشات الأصغر */
+@media (max-width: 768px) {
+  .contact h1 {
+    font-size: 45px;
+  }
+
+  .contact p {
+    font-size: 15px;
+    padding-bottom: 40px;
+  }
+
+  .form-container {
+    padding: 20px;
+    max-width: 90%;
+    /* لتناسب الشاشات الصغيرة بشكل أفضل */
+  }
+
+  .info {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+  }
+
+  .info-container {
+    min-width: unset;
+    /* لإزالة الحد الأدنى للعرض في الشاشات الصغيرة */
+    width: 90%;
+    /* جعل حاوية المعلومات تأخذ عرضًا أكبر */
+    text-align: center;
+    /* محاذاة النص في المنتصف للحاويات في الشاشات الصغيرة */
+  }
+
+  .info-container>p,
+  .info-container>h4 {
+    text-align: center;
+    /* محاذاة النص في المنتصف للحاويات في الشاشات الصغيرة */
+  }
+}

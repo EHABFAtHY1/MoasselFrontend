@@ -1,0 +1,92 @@
+.book-list {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  background-color: #f7f9fc; /* Light background */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Light shadow for card effect */
+  border-radius: 12px;
+}
+
+a {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  border-radius: 50%;
+  padding: 8px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+a > img {
+  height: 35px;
+}
+
+a:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.1);
+}
+
+.book-list > h2 {
+  margin-bottom: 20px;
+  color: #0040ff;
+  font-size: 32px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.book-table th,
+.book-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.book-table th {
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.book-table td {
+  background-color: #f9f9f9;
+  font-size: 16px;
+}
+
+.book-table tr:hover {
+  background-color: #f1f1f1;
+  transition: background-color 0.2s ease;
+}
+
+th > img {
+  cursor: pointer;
+  height: 18px;
+  transition: transform 0.3s;
+}
+
+th > img:hover {
+  transform: rotate(20deg);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .book-list {
+    padding: 20px;
+  }
+
+  .book-table th,
+  .book-table td {
+    padding: 10px;
+    font-size: 14px;
+  }
+}

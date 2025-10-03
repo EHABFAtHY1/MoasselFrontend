@@ -1,0 +1,234 @@
+/* Start Your Journey Section */
+.start-journey {
+  padding: 120px 0 80px 0;
+  /* بادينغ علوي وسفلي */
+  display: flex;
+  flex-direction: row-reverse;
+  /* ترتيب المحتوى والصورة ليتناسب مع RTL */
+  align-items: center;
+  justify-content: center;
+  background-color: #F9F9F7;
+  /* خلفية فاتحة */
+  direction: rtl;
+  /* اتجاه المحتوى */
+  text-align: right;
+  /* محاذاة النص لليمين */
+  gap: 50px;
+  /* مسافة بين المحتوى والصورة */
+  max-width: 1200px;
+  margin: 0 auto;
+  /* لوسيطة المحتوى */
+}
+
+.journey-content {
+  flex: 1;
+  min-width: 300px;
+  padding-right: 30px;
+  /* مسافة داخلية لليمين */
+}
+
+.start-journey h1 {
+  font-family: 'Cairo', sans-serif;
+  font-size: 55px;
+  /* حجم أكبر للعناوين الجذابة */
+  font-weight: 800;
+  /* خط أثقل */
+  color: #156313;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.start-journey p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  color: #495460;
+  margin-bottom: 40px;
+  line-height: 1.7;
+  max-width: 550px;
+  /* لضبط عرض النص */
+}
+
+.journey-btn {
+  /* سيستخدم تصميم .red-button الموجود بالفعل في الـ NAV */
+  padding: 15px 35px;
+  font-size: 19px;
+}
+
+.journey-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  /* توسيط الصورة */
+  align-items: center;
+  min-width: 350px;
+}
+
+.journey-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  /* حواف مستديرة للصورة */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Download App Section */
+.download-app {
+  background-color: #156313;
+  /* خلفية خضراء داكنة */
+  color: white;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: row;
+  /* ترتيب الصورة والمحتوى ليتناسب مع RTL */
+  align-items: center;
+  justify-content: center;
+  direction: rtl;
+  text-align: right;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 80px auto;
+  /* مسافة علوية وسفلية */
+  border-radius: 20px;
+  /* حواف مستديرة للقسم بأكمله */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.app-content {
+  flex: 1;
+  min-width: 300px;
+  padding-left: 30px;
+  /* مسافة داخلية لليسار */
+}
+
+.download-app h2 {
+  font-family: 'Cairo', sans-serif;
+  font-size: 45px;
+  font-weight: 700;
+  color: #DBDFD0;
+  /* لون فاتح للعناوين */
+  margin-bottom: 20px;
+}
+
+.download-app p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 30px;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.app-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  /* محاذاة الأزرار لليمين */
+}
+
+.app-buttons a {
+  display: block;
+}
+
+.app-buttons img {
+  height: 60px;
+  /* حجم أيقونات المتاجر */
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.app-buttons img:hover {
+  transform: translateY(-5px);
+  /* تأثير بسيط عند التمرير */
+}
+
+.app-mockup {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 250px;
+}
+
+.app-mockup img {
+  max-height: 450px;
+  /* ارتفاع أقصى للموك أب */
+  width: auto;
+  transform: translateY(20px);
+  /* رفع الصورة قليلاً عن القاعدة */
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.3));
+  /* ظل جذاب */
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+
+  .start-journey,
+  .download-app {
+    flex-direction: column;
+    /* ترتيب عمودي في الشاشات الأصغر */
+    text-align: center;
+    padding: 80px 20px;
+    gap: 40px;
+  }
+
+  .journey-content,
+  .app-content {
+    padding: 0;
+  }
+
+  .start-journey h1 {
+    font-size: 40px;
+  }
+
+  .download-app h2 {
+    font-size: 35px;
+  }
+
+  .journey-image,
+  .app-mockup {
+    order: -1;
+    /* لجعل الصورة تظهر قبل النص في الترتيب العمودي */
+  }
+
+  .app-buttons {
+    justify-content: center;
+    /* توسيط الأزرار في الشاشات الصغيرة */
+  }
+
+  .app-mockup img {
+    max-height: 350px;
+    transform: translateY(0);
+    /* إلغاء الرفع في الشاشات الصغيرة */
+  }
+}
+
+@media (max-width: 576px) {
+  .start-journey h1 {
+    font-size: 35px;
+  }
+
+  .start-journey p,
+  .download-app p {
+    font-size: 16px;
+  }
+
+  .journey-btn {
+    padding: 12px 25px;
+    font-size: 17px;
+  }
+
+  .download-app h2 {
+    font-size: 30px;
+  }
+
+  .app-buttons {
+    flex-direction: column;
+    /* ترتيب الأزرار عموديًا */
+    align-items: center;
+    /* توسيط الأزرار */
+  }
+
+  .app-buttons img {
+    height: 50px;
+  }
+}

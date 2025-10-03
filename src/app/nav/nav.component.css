@@ -1,0 +1,217 @@
+/* إضافة الفونت العربي */
+@import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap');
+
+
+
+
+nav {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  direction: rtl;
+  /* الكتابة من اليمين لليسار */
+  font-family: 'Cairo', sans-serif;
+
+}
+
+.topnav {
+  width: 100vw;
+  height: 35px;
+  background-color: #156313;
+  position: relative;
+  left: 0;
+  top: 0;
+}
+
+
+.connections {
+
+
+  width: 100vw;
+  height: 35px;
+  padding: 0px 180px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: white;
+
+}
+
+.connections img {
+  height: 25px;
+  background-color: white;
+  border-radius: 25px;
+  margin: 3px;
+}
+
+.second-nav {
+  width: 100vw;
+  height: 70px;
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  left: 0;
+
+}
+
+.second-nav>div {
+
+  width: 100vw;
+  height: 70px;
+  /* margin: 0px 40px; */
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color:aqua ; */
+}
+
+.icon>h1 {
+  margin-left: 10px;
+  font-weight: 600;
+  /* Semi-bold */
+  font-style: italic;
+  /* Italic */
+  color: rgb(108, 118, 61);
+  font-size: 40px;
+}
+
+.icon img {
+  height: 55px;
+  border-radius: 50%;
+}
+
+.second-nav img {
+  /* background-color: rgb(255, 255, 255);
+  color: white; */
+  height: 55px;
+}
+
+.links {
+  margin: 0;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+  /* margin: 0px 10px; */
+  padding: 8px 15px;
+  font-size: 18px;
+  border-radius: 20px;
+  font-family: "DM Sans";
+}
+
+.links a:hover {
+  background-color: #DBDFD0;
+}
+
+
+.second-nav button {
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-size: 18px;
+  border-color: black;
+  cursor: pointer;
+}
+
+.red-button {
+  padding: 15px 25px;
+  font-size: 18px;
+  color: white;
+  background-color: #156313;
+  /* Button color */
+  border: none;
+  border-radius: 30px;
+  /* Rounded corners */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.red-button:hover {
+  background-color: #3b9339;
+  /* Darker shade on hover */
+}
+
+/* إضافة هذه الخاصية لدعم الكتابة من اليمين لليسار */
+nav {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  direction: rtl;
+  /* لضبط النصوص من اليمين لليسار */
+}
+
+.second-nav {
+  width: 100vw;
+  height: 70px;
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  left: 0;
+}
+
+.second-nav>div {
+  width: 100vw;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon>h1 {
+  margin-right: 10px;
+  /* تغيير المسافة لجعلها متوافقة مع الكتابة من اليمين لليسار */
+  font-weight: 600;
+  font-style: italic;
+  color: #156313;
+  font-size: 40px;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 15px;
+  font-size: 18px;
+  border-radius: 20px;
+  font-family: "DM Sans";
+}
+
+.links a:hover {
+  background-color: #DBDFD0;
+}
+
+.second-nav button {
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-size: 18px;
+  border-color: black;
+  cursor: pointer;
+}
+
+.red-button {
+  padding: 15px 25px;
+  font-size: 18px;
+  color: white;
+  background-color: #156313;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.red-button:hover {
+  background-color: #3b9339;
+}
